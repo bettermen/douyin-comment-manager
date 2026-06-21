@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Playwright
+.playwright/
+*.png
+*.jpg
+!reply_templates.json
+
+# Output
+output/
+*.json
+!reply_templates.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
